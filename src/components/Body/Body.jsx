@@ -1,7 +1,11 @@
-function Body() {
-    return (
-        <div>Body</div>
-    );
-}
+import CategoryOne from "./CategoryOne";
+import CategoryTwo from "./CategoryTwo";
 
-export default Body;
+export default function Body() {
+return(
+    <>
+    < CategoryOne/>
+    <CategoryTwo />
+    </>
+)
+}

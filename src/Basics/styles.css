@@ -1,0 +1,63 @@
+.slide {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 500px;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.image {
+    width: fill;
+}
+
+.leftButton,
+.rightButton {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    background-color: rgba(0, 0, 0, 0.85);
+    border: none;
+    border-radius: 50%;
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.leftButton {
+    left: 10px;
+}
+
+.rightButton {
+    right: 10px;
+}
+.app {
+  font-family: sans-serif;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+h2 {
+  margin: 0 0 10px;
+}
+
+button {
+  margin: 4px;
+  padding: 6px 12px;
+  cursor: pointer;
+}

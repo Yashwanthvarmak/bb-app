@@ -1,0 +1,47 @@
+const products = [
+  {
+    id: 1,
+    brand: "fresho!",
+    name: "Capsicum - Green",
+    image: "/assets/images/img1.jpeg",
+    discount: "40% OFF",
+    price: 94,
+    originalPrice: 156,
+    quantity: "1 kg",
+    deliveryTime: "10 MINS",
+  },
+  {
+    id: 2,
+    brand: "fresho!",
+    name: "Carrot - Orange",
+    image: "/assets/images/img2.jpeg",
+    discount: "24% OFF",
+    price: 73.72,
+    originalPrice: 97,
+    quantity: "1 kg",
+    deliveryTime: "10 MINS",
+  },
+  {
+    id: 3,
+    brand: "fresho!",
+    name: "Cauliflower",
+    image: "/assets/images/img3.jpeg",
+    discount: "20% OFF",
+    price: 52.6,
+    originalPrice: 65.75,
+    quantity: "1 pc (approx. 400 to 600g)",
+    deliveryTime: "10 MINS",
+  },
+  {
+    id: 4,
+    name: "Coriander Leaves Without Roots",
+    image: "/assets/images/img4.jpeg",
+    discount: "24% OFF",
+    price: 85.88,
+    originalPrice: 113,
+    quantity: "1 kg",
+    deliveryTime: "10 MINS",
+  },
+];
+
+export default products;
