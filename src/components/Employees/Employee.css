@@ -1,0 +1,49 @@
+.employees-page {
+  padding: 20px;
+}
+
+.filters {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.filters select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.filters select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.employee-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.employee-card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  background: #fff;
+}
+
+.employee-card h3 {
+  margin: 0 0 10px 0;
+  font-size: 16px;
+}
+
+.employee-card p {
+  margin: 4px 0;
+  font-size: 14px;
+  color: #444;
+}
+* {
+  box-sizing: border-box;
+}

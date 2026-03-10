@@ -7,6 +7,7 @@ import { getTotal } from "./Basics/functiontwo";
 import Quantity from "./Basics/Quantity";
 import SearchInput from "./Basics/SearchInput";
 import TodoList from "./Basics/TodoList";
+import Employees from "./components/Employees/Employees";
 
 
 
@@ -55,6 +56,7 @@ function App() {
         <ColorChanger />
         <TodoList />
         <Curossel data={slides}/> */}
+        <Employees />
     </>);
 
 }

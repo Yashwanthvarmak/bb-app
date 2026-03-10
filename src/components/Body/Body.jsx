@@ -1,11 +1,11 @@
 import CategoryOne from "./CategoryOne";
-import CategoryTwo from "./CategoryTwo";
+import Products from "./Products";
 
 export default function Body() {
 return(
     <>
     < CategoryOne/>
-    <CategoryTwo />
+    <Products />
     </>
 )
 }

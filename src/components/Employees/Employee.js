@@ -1,0 +1,321 @@
+export const EmployeeData = [
+  {
+    employee: "EMP001",
+    firstName: "Alice",
+    lastName: "Johnson",
+    email: "alice.johnson@example.com",
+    phoneNumber: "555-0101",
+    hireDate: "2018-06-12",
+    jobId: "SALES_MGR",
+    salary: 85000,
+    commissionPct: 0.1,
+    managerId: "EMP011",
+    departmentId: 10,
+    gender: "Female"
+  },
+  {
+    employee: "EMP002",
+    firstName: "Bob",
+    lastName: "Martinez",
+    email: "bob.martinez@example.com",
+    phoneNumber: "555-0102",
+    hireDate: "2019-02-20",
+    jobId: "SALES_REP",
+    salary: 54000,
+    commissionPct: 0.05,
+    managerId: "EMP001",
+    departmentId: 10,
+    gender: "Male"
+  },
+  {
+    employee: "EMP003",
+    firstName: "Catherine",
+    lastName: "Lee",
+    email: "catherine.lee@example.com",
+    phoneNumber: "555-0103",
+    hireDate: "2020-11-01",
+    jobId: "MARKETING_SPEC",
+    salary: 62000,
+    commissionPct: 0,
+    managerId: "EMP012",
+    departmentId: 20,
+    gender: "Female"
+  },
+  {
+    employee: "EMP004",
+    firstName: "David",
+    lastName: "Nguyen",
+    email: "david.nguyen@example.com",
+    phoneNumber: "555-0104",
+    hireDate: "2017-04-15",
+    jobId: "DEV_LEAD",
+    salary: 98000,
+    commissionPct: 0,
+    managerId: "EMP013",
+    departmentId: 30,
+    gender: "Male"
+  },
+  {
+    employee: "EMP005",
+    firstName: "Elena",
+    lastName: "Garcia",
+    email: "elena.garcia@example.com",
+    phoneNumber: "555-0105",
+    hireDate: "2021-08-23",
+    jobId: "QA_ENGINEER",
+    salary: 68000,
+    commissionPct: 0,
+    managerId: "EMP004",
+    departmentId: 30,
+    gender: "Female"
+  },
+  {
+    employee: "EMP006",
+    firstName: "Frank",
+    lastName: "Wright",
+    email: "frank.wright@example.com",
+    phoneNumber: "555-0106",
+    hireDate: "2016-01-05",
+    jobId: "FIN_ANALYST",
+    salary: 73000,
+    commissionPct: 0,
+    managerId: "EMP014",
+    departmentId: 40,
+    gender: "Male"
+  },
+  {
+    employee: "EMP007",
+    firstName: "Grace",
+    lastName: "Kim",
+    email: "grace.kim@example.com",
+    phoneNumber: "555-0107",
+    hireDate: "2015-09-30",
+    jobId: "HR_SPECIALIST",
+    salary: 60000,
+    commissionPct: 0,
+    managerId: "EMP015",
+    departmentId: 50,
+    gender: "Female"
+  },
+  {
+    employee: "EMP008",
+    firstName: "Hector",
+    lastName: "Ocampo",
+    email: "hector.ocampo@example.com",
+    phoneNumber: "555-0108",
+    hireDate: "2022-03-14",
+    jobId: "SUPPORT",
+    salary: 48000,
+    commissionPct: 0,
+    managerId: "EMP016",
+    departmentId: 60,
+    gender: "Male"
+  },
+  {
+    employee: "EMP009",
+    firstName: "Ivy",
+    lastName: "Patel",
+    email: "ivy.patel@example.com",
+    phoneNumber: "555-0109",
+    hireDate: "2014-12-01",
+    jobId: "PRODUCT_MGR",
+    salary: 105000,
+    commissionPct: 0,
+    managerId: "EMP017",
+    departmentId: 70,
+    gender: "Female"
+  },
+  {
+    employee: "EMP010",
+    firstName: "Jason",
+    lastName: "Brown",
+    email: "jason.brown@example.com",
+    phoneNumber: "555-0110",
+    hireDate: "2013-07-19",
+    jobId: "CTO",
+    salary: 180000,
+    commissionPct: 0,
+    managerId: null,
+    departmentId: 0,
+    gender: "Male"
+  },
+  {
+    employee: "EMP011",
+    firstName: "Karen",
+    lastName: "Singh",
+    email: "karen.singh@example.com",
+    phoneNumber: "555-0111",
+    hireDate: "2012-05-10",
+    jobId: "VP_SALES",
+    salary: 150000,
+    commissionPct: 0.15,
+    managerId: "EMP010",
+    departmentId: 10,
+    gender: "Female"
+  },
+  {
+    employee: "EMP012",
+    firstName: "Liam",
+    lastName: "O'Connor",
+    email: "liam.oconnor@example.com",
+    phoneNumber: "555-0112",
+    hireDate: "2019-10-02",
+    jobId: "DATA_SCI",
+    salary: 95000,
+    commissionPct: 0,
+    managerId: "EMP013",
+    departmentId: 30,
+    gender: "Male"
+  },
+  {
+    employee: "EMP013",
+    firstName: "Maya",
+    lastName: "Rossi",
+    email: "maya.rossi@example.com",
+    phoneNumber: "555-0113",
+    hireDate: "2011-03-22",
+    jobId: "ENG_DIR",
+    salary: 140000,
+    commissionPct: 0,
+    managerId: "EMP010",
+    departmentId: 30,
+    gender: "Female"
+  },
+  {
+    employee: "EMP014",
+    firstName: "Noah",
+    lastName: "Khan",
+    email: "noah.khan@example.com",
+    phoneNumber: "555-0114",
+    hireDate: "2018-09-09",
+    jobId: "FIN_DIR",
+    salary: 130000,
+    commissionPct: 0,
+    managerId: "EMP010",
+    departmentId: 40,
+    gender: "Male"
+  },
+  {
+    employee: "EMP015",
+    firstName: "Olivia",
+    lastName: "Peterson",
+    email: "olivia.peterson@example.com",
+    phoneNumber: "555-0115",
+    hireDate: "2020-01-17",
+    jobId: "HR_MANAGER",
+    salary: 82000,
+    commissionPct: 0,
+    managerId: "EMP010",
+    departmentId: 50,
+    gender: "Female"
+  },
+  {
+    employee: "EMP016",
+    firstName: "Paul",
+    lastName: "Adams",
+    email: "paul.adams@example.com",
+    phoneNumber: "555-0116",
+    hireDate: "2021-06-30",
+    jobId: "OPS_LEAD",
+    salary: 76000,
+    commissionPct: 0,
+    managerId: "EMP017",
+    departmentId: 80,
+    gender: "Male"
+  },
+  {
+    employee: "EMP017",
+    firstName: "Quinn",
+    lastName: "Lopez",
+    email: "quinn.lopez@example.com",
+    phoneNumber: "555-0117",
+    hireDate: "2010-11-11",
+    jobId: "COO",
+    salary: 170000,
+    commissionPct: 0,
+    managerId: null,
+    departmentId: 0,
+    gender: "Male"
+  },
+  {
+    employee: "EMP018",
+    firstName: "Rita",
+    lastName: "Singh",
+    email: "rita.singh@example.com",
+    phoneNumber: "555-0118",
+    hireDate: "2016-02-26",
+    jobId: "UX_DESIGN",
+    salary: 70000,
+    commissionPct: 0,
+    managerId: "EMP013",
+    departmentId: 30,
+    gender: "Female"
+  },
+  {
+    employee: "EMP019",
+    firstName: "Sam",
+    lastName: "Parker",
+    email: "sam.parker@example.com",
+    phoneNumber: "555-0119",
+    hireDate: "2023-05-03",
+    jobId: "INTERN",
+    salary: 32000,
+    commissionPct: 0,
+    managerId: "EMP004",
+    departmentId: 30,
+    gender: "Male"
+  },
+  {
+    employee: "EMP020",
+    firstName: "Tara",
+    lastName: "Evans",
+    email: "tara.evans@example.com",
+    phoneNumber: "555-0120",
+    hireDate: "2014-07-07",
+    jobId: "LEGAL_COUNSEL",
+    salary: 120000,
+    commissionPct: 0,
+    managerId: "EMP010",
+    departmentId: 90,
+    gender: "Female"
+  },
+];
+
+export const departments = [
+  {
+    departmentId: 10,
+    departmentName: "Sales"
+  },
+  {
+    departmentId: 20,
+    departmentName: "Marketing"
+  },
+  {
+    departmentId: 30,
+    departmentName: "Engineering"
+  },
+  {
+    departmentId: 40,
+    departmentName: "Finance"
+  },
+  {
+    departmentId: 50,
+    departmentName: "Human Resources"
+  },
+  {
+    departmentId: 60,
+    departmentName: "Support"
+  },
+  {
+    departmentId: 70,
+    departmentName: "Product Management"
+  },
+  {
+    departmentId: 80,
+    departmentName: "Operations"
+  },
+  {
+    departmentId: 90,
+    departmentName: "Legal"
+  },
+];

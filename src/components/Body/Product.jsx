@@ -1,7 +1,7 @@
 import "./CategoryTwo.css";
 import products from "./data.js";
 
-function ProductCard({ product }) {
+export default function Product({ product }) {
   return (
     <div className="card">
 
@@ -30,18 +30,3 @@ function ProductCard({ product }) {
     </div>
   );
 }
-
-function CategoryTwo() {
-  return (
-    <div className="page">
-      <h2 className="section-title">My Smart Basket</h2>
-      <div className="cards-container">
-        {products.map((product) => (
-          <ProductCard key={product.id} product={product} />
-        ))}
-      </div>
-    </div>
-  );
-}
-
-export default CategoryTwo;
